@@ -1,0 +1,14 @@
+# Node.js dependencies
+node_modules/
+
+# Uploaded files (ignore everything inside uploads/)
+uploads/
+
+# Local metadata (optional, if you don’t want to track)
+metadata.json
+
+# Logs
+*.log
+
+# Environment variables (if you use them)
+.env
